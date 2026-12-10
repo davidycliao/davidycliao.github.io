@@ -6,9 +6,13 @@
 
 ### 國立臺灣大學
 
-**2026 秋季** — 東亞比較立法政治專題 [![Syllabus](https://img.shields.io/badge/Syllabus-000000?logo=bookstack&logoColor=white)](https://www.dropbox.com/scl/fi/50904i72rz337u8ekj2i8/NTLDEV_7192.pdf?rlkey=vhf6r23r8nypnbfwb8m58x7fi&dl=0)
+**2026 秋季** — 東亞比較立法政治專題（研究所課程） [![Syllabus](https://img.shields.io/badge/Syllabus-000000?logo=bookstack&logoColor=white)](https://www.dropbox.com/scl/fi/50904i72rz337u8ekj2i8/NTLDEV_7192.pdf?rlkey=vhf6r23r8nypnbfwb8m58x7fi&dl=0)
 
-**2026 秋季** — 文本作為資料：社會科學研究的計算方法 [![Syllabus](https://img.shields.io/badge/Syllabus-000000?logo=bookstack&logoColor=white)](https://www.dropbox.com/scl/fi/tvjzhuohrjofltgvlkv7v/NTLDEV_7191.pdf?rlkey=9mnq08bg8i8hfo4jinzc408w7&dl=0) [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/davidycliao/NTLDEV-7191-1151)
+**2026 秋季** — 文本作為資料：社會科學研究的計算方法（研究所課程） [![Syllabus](https://img.shields.io/badge/Syllabus-000000?logo=bookstack&logoColor=white)](https://www.dropbox.com/scl/fi/tvjzhuohrjofltgvlkv7v/NTLDEV_7191.pdf?rlkey=9mnq08bg8i8hfo4jinzc408w7&dl=0) [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/davidycliao/NTLDEV-7191-1151)
+
+**2026 春季** — 政策與政治偏好的測量：理論與應用（研究所課程）
+
+**2026 春季** — 東亞導論（大學部課程）
 
 ---
 
