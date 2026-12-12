@@ -13,8 +13,6 @@
 
 <p>My current research examines how people and institutions make sense of political information, and how those interpretations shape representation, belief updating, and democratic governance. My work is anchored in the comparative study of East Asian politics, particularly Taiwan, while also drawing on cases from the UK, the US, and continental Europe. I use legislative data, survey experiments, and text-as-data methods. With these tools, I study how electoral systems shape legislative behaviour and why citizens come to misperceive politics. I also examine large language models and other AI systems, both as political actors and as instruments of measurement.</p>
 
-<p>If you are attending APSA in Boston this year, visiting Taipei or Hualien (or Taroko/Truku), or just passing through Taiwan after the summer, please feel free to reach out. I would be very happy to grab a coffee or a beer.</p>
-
 
 <!-- 
 
