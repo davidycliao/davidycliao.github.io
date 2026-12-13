@@ -20,7 +20,7 @@
 <p style="margin-top: 1.5em; margin-bottom: 1em;"><strong>正在進行中的項目</strong></p>
 
 <ul style="padding-left: 1.5em;">
-  <li>Citizens’ Narratives of Partisan Conflict: Survey and Experimental Evidence. (with <a href="https://sjankin.com" style="color: #9ab8b8;">Slava Jankin</a> and <a href="https://litangmacro.github.io" style="color: #9ab8b8;">Li Tang</a>)</li>
+  <li>Citizens’ Narratives of Partisan Conflict. (with <a href="https://sjankin.com" style="color: #9ab8b8;">Slava Jankin</a> and <a href="https://litangmacro.github.io" style="color: #9ab8b8;">Li Tang</a>)</li>
   <li>Governance Values in Open-Weight LLMs: Reliability and Cross-National Differences. (with <a href="https://sites.google.com/view/drtingluo/home" style="color: #9ab8b8;">Ting Luo</a> and <a href="https://sjankin.com" style="color: #9ab8b8;">Slava Jankin</a>)</li>
   <li>The Rural-Urban Divide in Populist Rhetoric. (with <a href="https://eavigano.github.io" style="color: #9ab8b8;">Edoardo Viganò</a> and <a href="https://www.javiermcanto.es" style="color: #9ab8b8;">Javier Martínez‑Cantó</a>)</li>
 </ul>
